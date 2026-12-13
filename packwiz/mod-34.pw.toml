@@ -1,0 +1,8 @@
+name = "CasinoCraft"
+filename = "mods/CasinoCraft_1.20.1_v25.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5942/243/CasinoCraft_1.20.1_v25.jar"
+hash-format = "sha256"
+hash = "470aede4e24e074c29637fe92ae822aa0f71d787f62e7c352f4c647632ef6a16"

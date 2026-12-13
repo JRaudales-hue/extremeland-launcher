@@ -1,0 +1,8 @@
+name = "Lightman’s Currency"
+filename = "mods/lightmanscurrency-1.20.1-2.2.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wvMc8AJt/versions/I3G5IU89/lightmanscurrency-1.20.1-2.2.3.1.jar"
+hash-format = "sha256"
+hash = "5778e93b94a1f4a564e7a3ca7b80cb87620afceab1af75b77e2245a98478af65"

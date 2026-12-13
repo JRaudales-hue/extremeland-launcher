@@ -1,0 +1,8 @@
+name = "Gran Casino - lightmanscurrency-client.lcconfig"
+filename = "config/lightmanscurrency-client.lcconfig"
+side = "client"
+
+[download]
+url = "https://github.com/JRaudales-hue/extremeland-launcher/releases/download/menu-1.6.0/lightmanscurrency-client.lcconfig"
+hash-format = "sha256"
+hash = "afaa3bad81f77b179f408ab26ecb091fd4ee5ed6238e160997a545c63039b237"

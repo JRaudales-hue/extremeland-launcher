@@ -1,0 +1,8 @@
+name = "Gran Casino - casinocraft-common.toml"
+filename = "config/casinocraft-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/JRaudales-hue/extremeland-launcher/releases/download/menu-1.6.0/casinocraft-common.toml"
+hash-format = "sha256"
+hash = "c1219516c1a1353d2d5d25fffaf6e0b8d24851e372852f189f8082438ba37656"

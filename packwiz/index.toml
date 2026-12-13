@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mod-29.pw.toml"
-hash = "27f641c02044f9f19ae8f394f5dc4e2bafb7f3430d4fbf5d707914470f438275"
+hash = "daa154b39fedd99228c9787b92fceeca47f1938ab1e60c6a9535fd8dd7da02f9"
 metafile = true
 
 [[files]]
@@ -303,3 +303,33 @@ hash = "e81cd74ece1639d5d8dd2077c39f2de0a1880ce1d2aafa0fe7b51641aa40ab94"
 [[files]]
 file = "emotes/comunidad_twerk.json"
 hash = "2fb9fcebee765eb561199508b5f1c7381e54cad8b132eb65e345f31006b91970"
+
+[[files]]
+file = "club-casinocraft-common.toml.pw.toml"
+hash = "a297606da14017d5f483b3bddd253c6aa57236541e1877cd1ee82c56313aa610"
+metafile = true
+
+[[files]]
+file = "club-lightmanscurrency-client.lcconfig.pw.toml"
+hash = "f78497eb239d24ad38c3eaad9134c6a3604020aeaf4149343f0504bbfa6d93c5"
+metafile = true
+
+[[files]]
+file = "mod-33.pw.toml"
+hash = "269687e1b8948641c72bb295989a3ce4c8f09665babee2587862ac6aa4875bd7"
+metafile = true
+
+[[files]]
+file = "mod-34.pw.toml"
+hash = "6629477ffb6a4237e0e95a63c6abf40a4b5b65348ec3cc5fc245ab9301516844"
+metafile = true
+
+[[files]]
+file = "mod-35.pw.toml"
+hash = "8b721dd496a95cffa108530e2baddd80c90a69f5551ac504466c840535cab335"
+metafile = true
+
+[[files]]
+file = "mod-36.pw.toml"
+hash = "c183fa14359bc42b51a0b1a9c04cd511fab2ea1488265d98d706e76e7c67fcfc"
+metafile = true
