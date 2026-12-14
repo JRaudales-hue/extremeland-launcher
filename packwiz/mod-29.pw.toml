@@ -1,8 +1,8 @@
-name = "extremeland-menu-misiones-1.6.2.jar"
-filename = "mods/extremeland-menu-misiones-1.6.2.jar"
+name = "extremeland-menu-misiones-1.6.3.jar"
+filename = "mods/extremeland-menu-misiones-1.6.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/JRaudales-hue/extremeland-launcher/releases/download/menu-1.6.2/extremeland-menu-misiones-1.6.2.jar"
+url = "https://github.com/JRaudales-hue/extremeland-launcher/releases/download/menu-1.6.3/extremeland-menu-misiones-1.6.3.jar"
 hash-format = "sha256"
-hash = "76297de3c28b39721dcbe0e7e748b4321e9098a1243a088ccf2eaed55c12f71e"
+hash = "bfcba7127584c26b78740b9b8993f58aee0976b25de4985ab5408aa2d470bbe4"
