@@ -1,0 +1,8 @@
+name = "wateraudio-1.0.0-extremeland.1.jar"
+filename = "mods/wateraudio-1.0.0-extremeland.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/JRaudales-hue/extremeland-launcher/releases/download/fiesta-1.0.0/wateraudio-1.0.0-extremeland.1.jar"
+hash-format = "sha256"
+hash = "a8891e0b12446c081810d6674f4995a0726e501785aafc094fabaacaa9efb2ef"

@@ -1,0 +1,8 @@
+name = "hempfarmer-1.20.1-0.0.1-extremeland.1.jar"
+filename = "mods/hempfarmer-1.20.1-0.0.1-extremeland.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/JRaudales-hue/extremeland-launcher/releases/download/fiesta-1.0.0/hempfarmer-1.20.1-0.0.1-extremeland.1.jar"
+hash-format = "sha256"
+hash = "47fd22ad03c415c799f5ef3b1d9cc0f9f1809c6495328f9f5ae5cac20ed73613"

@@ -1,0 +1,8 @@
+name = "WaterFrames - ajustes iniciales ExtremeLand"
+filename = "defaultconfigs/waterframes-server.toml"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/JRaudales-hue/extremeland-launcher/main/packwiz/fiesta-waterframes-server.toml"
+hash-format = "sha256"
+hash = "d6427ba95d9018a551694fd8679c614ec68f547ae85bdd01f945c5afae95c38e"

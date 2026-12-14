@@ -1,0 +1,8 @@
+name = "barbequesdelight-1.0.6.jar"
+filename = "mods/barbequesdelight-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rtu7uERF/versions/LsvcmS2n/barbequesdelight-1.0.6.jar"
+hash-format = "sha256"
+hash = "8e19c2a17d4ee2e713a30e3b60d84381e1076d3f17609ed0bc8f59c850b1ff35"

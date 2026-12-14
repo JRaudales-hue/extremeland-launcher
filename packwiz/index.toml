@@ -333,3 +333,58 @@ metafile = true
 file = "mod-36.pw.toml"
 hash = "c183fa14359bc42b51a0b1a9c04cd511fab2ea1488265d98d706e76e7c67fcfc"
 metafile = true
+
+[[files]]
+file = "fiestaframes.pw.toml"
+hash = "98b5680ef92714bb1efe38d910674a7c472e24eb7b17f15712bb72344914ce81"
+metafile = true
+
+[[files]]
+file = "fiestamedia.pw.toml"
+hash = "02084738e4f01c7c739e0894850bc3b651e7c8c029a091191ec0180b8067bb7b"
+metafile = true
+
+[[files]]
+file = "fiestacore.pw.toml"
+hash = "b6e19627bd7cebfedd492a160659edf3789ac2d1e6ad2063aa45f5e74a728ea2"
+metafile = true
+
+[[files]]
+file = "fiestayoutube.pw.toml"
+hash = "c7d5bde8520a589a3b4080639d321884ed5ecd290f995fcda4ce00cf4db3926e"
+metafile = true
+
+[[files]]
+file = "fiestabrewery.pw.toml"
+hash = "8b72b5aceac9cf9ad5aa0fdd7d7c4c595bbfe6ddd977e007895b6915a2d65ecd"
+metafile = true
+
+[[files]]
+file = "fiestafarm.pw.toml"
+hash = "45861c0d30d04e5c248b7422451b71ca9fba51bd03d4d9724f06f0df9682501b"
+metafile = true
+
+[[files]]
+file = "fiestaarchitect.pw.toml"
+hash = "d6faed9c6504a483682a441cb6ae9a6a0ab87dacb09c7dce21450bb3e948984c"
+metafile = true
+
+[[files]]
+file = "fiestabbq.pw.toml"
+hash = "73829ab1cce641a173c5e4ffec04e63d9e9b2d43d172ca1f6ea034561d05ab7e"
+metafile = true
+
+[[files]]
+file = "fiestaaudio.pw.toml"
+hash = "0b550f4b1e7efe8b2bdbb0cbe3a438060c2b44ec217efec1d40584346edd44a4"
+metafile = true
+
+[[files]]
+file = "fiestahemp.pw.toml"
+hash = "ff4223ceccb2fcc201eb1349be6045bb8be95fb670bba00254dd9eaa4bf58844"
+metafile = true
+
+[[files]]
+file = "fiesta-waterframes-defaults.pw.toml"
+hash = "3b608cacdbb716fe2b082be558c0997af2ab98574c091052cf2b5056d04fa9c6"
+metafile = true

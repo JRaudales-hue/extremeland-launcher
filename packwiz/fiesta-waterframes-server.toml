@@ -1,0 +1,46 @@
+
+[waterframes]
+
+	[waterframes.rendering]
+		maxWidth = 16.0
+		maxHeight = 16.0
+		maxRenderDistance = 32
+		maxProjectionDistance = 32.0
+		keepRendering = true
+
+	[waterframes.multimedia]
+		maxVolumeDistance = 32
+		maxVolume = 100
+		masterVolume = true
+		vsEurekaCompat = true
+
+		[waterframes.multimedia.watermedia]
+			enable = true
+
+	[waterframes.block_behavior]
+		lightOnPlay = true
+		forceLightOnPlay = false
+		lagTickCorrection = true
+
+		[waterframes.block_behavior.redstone]
+			enable = true
+			masterMode = false
+			experimentalPlaylistMode = false
+
+	[waterframes.remote_control]
+		distance = 32
+
+	[waterframes.permissions]
+		usePermissionsAPI = false
+		usableInAdventureMode = false
+		usableInSurvivalMode = true
+		usableForAnyone = true
+		allowSaving = true
+		usableRemote = true
+		usableRemoteBinding = true
+
+		[waterframes.permissions.whitelist]
+			enable = true
+			blacklistMode = false
+			urls = ["imgur.com", "gyazo.com", "prntscr.com", "tinypic.com", "puu.sh", "pinimg.com", "photobucket.com", "staticflickr.com", "flic.kr", "tenor.co", "tenor.com", "gfycat.com", "giphy.com", "gph.is", "gifbin.com", "i.redd.it", "media.tumblr.com", "twimg.com", "githubusercontent.com", "googleusercontent.com", "googleapis.com", "wikimedia.org", "ytimg.com", "youtube.com", "youtu.be", "twitch.tv", "twitter.com", "x.com", "soundcloud.com", "kick.com", "streamable.com", "srrapero720.me", "fbcdn.net", "drive.google.com"]
+

@@ -1,0 +1,8 @@
+name = "letsdo-brewery-forge-2.0.6.jar"
+filename = "mods/letsdo-brewery-forge-2.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b7NV2plI/versions/CC0M409e/letsdo-brewery-forge-2.0.6.jar"
+hash-format = "sha256"
+hash = "c8ae46cac66ab2a054cac6f9353512855c2cebaf5eb2eacc38503a50f05c56ea"
