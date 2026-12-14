@@ -1,0 +1,8 @@
+name = "ExtremeLand - Efectos de fiesta"
+filename = "mods/extremeland-fiesta-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/JRaudales-hue/extremeland-launcher/releases/download/fiesta-1.0.1/extremeland-fiesta-1.0.0.jar"
+hash-format = "sha256"
+hash = "1a34d77e3543719c3184fcc985af4e681da8e48bc0384f9b248b25b335c5ba79"

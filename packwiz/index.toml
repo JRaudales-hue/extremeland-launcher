@@ -351,7 +351,7 @@ metafile = true
 
 [[files]]
 file = "fiestayoutube.pw.toml"
-hash = "c7d5bde8520a589a3b4080639d321884ed5ecd290f995fcda4ce00cf4db3926e"
+hash = "8f826a3ecd8251453e4937027f2bfa13ef7dade226da4d5a584c64875561117e"
 metafile = true
 
 [[files]]
@@ -387,4 +387,9 @@ metafile = true
 [[files]]
 file = "fiesta-waterframes-defaults.pw.toml"
 hash = "3b608cacdbb716fe2b082be558c0997af2ab98574c091052cf2b5056d04fa9c6"
+metafile = true
+
+[[files]]
+file = "fiestaeffects.pw.toml"
+hash = "f6c1477b4dd6199889431a3134b57e27fc9d61254bb5fe817213716b126bee61"
 metafile = true
