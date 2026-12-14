@@ -1,12 +1,12 @@
 name = "ExtremeLand - La Rueda Rota"
 author = "Jefferson"
-version = "2.6.1-casino.9"
+version = "2.6.1-casino.10"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3625560f687721a8750a866a4c0021df5c745c6ca44a26f5070acc4d2cf7d271"
+hash = "8945ddf58249d5a5c86e907b8051309f6c00a37f2c30fd8be443cf2de5598e93"
 
 [versions]
 minecraft = "1.20.1"
